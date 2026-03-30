@@ -1,0 +1,5786 @@
+[
+  {
+    "task_id": "post_9816",
+    "record_id": "ffc0ce8c194782f5",
+    "metadata": {
+      "url": "https://www.house086.com/thread-300147-1-213.html",
+      "title": "在南京检查完了，附上检查结果",
+      "author": "永远健康的小王",
+      "time": "2024/6/19",
+      "source_row_idx": 9816,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9817",
+    "record_id": "75cb9d40a6bb4c65",
+    "metadata": {
+      "url": "https://www.house086.com/thread-300021-1-112.html",
+      "title": "三疗后担心卡肺，卡肺症状有哪些",
+      "author": "谢沛霖",
+      "time": "2024/6/18",
+      "source_row_idx": 9817,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9818",
+    "record_id": "331cb9dd234db374",
+    "metadata": {
+      "url": "https://www.house086.com/thread-300097-1-145.html",
+      "title": "关于血小板的问题，自体移植后，22年6月pd1维持结束",
+      "author": "患者A",
+      "time": "2024/6/18",
+      "source_row_idx": 9818,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9819",
+    "record_id": "7f2dbe92842f946f",
+    "metadata": {
+      "url": "https://www.house086.com/thread-300036-1-151.html",
+      "title": "alk+用了脂质体手掌有很多褐色斑正常吗",
+      "author": "KkKkkai",
+      "time": "2024/6/18",
+      "source_row_idx": 9819,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9820",
+    "record_id": "c16139d8e6e1ae29",
+    "metadata": {
+      "url": "https://www.house086.com/thread-300028-1-205.html",
+      "title": "PICC管血栓求助",
+      "author": "余余余加油吧",
+      "time": "2024/6/18",
+      "source_row_idx": 9820,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9821",
+    "record_id": "ce3826a531eacf65",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299994-1-33.html",
+      "title": "弥漫大b三疗后的pet",
+      "author": "～S.u.nོ",
+      "time": "2024/6/17",
+      "source_row_idx": 9821,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9822",
+    "record_id": "83352e6017acd7d7",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299960-1-177.html",
+      "title": "弥漫大B泽布替尼",
+      "author": "L59",
+      "time": "2024/6/17",
+      "source_row_idx": 9822,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9823",
+    "record_id": "dd1ce4aa363d31f3",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299925-1-66.html",
+      "title": "288例滤泡性淋巴瘤患者临床特点及预后分析-中山医院数据",
+      "author": "土豪gold",
+      "time": "2024/6/16",
+      "source_row_idx": 9823,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "滤泡性淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "滤泡性淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "滤泡性淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9824",
+    "record_id": "bbe5970cd2b902b9",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299941-1-219.html",
+      "title": "鼻型NK/T结外细胞淋巴瘤",
+      "author": "18076658136",
+      "time": "2024/6/16",
+      "source_row_idx": 9824,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9825",
+    "record_id": "bfcca9633a09327e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299881-1-183.html",
+      "title": "求助:广州中肿淋巴瘤日间化疗缴费是办的住院程序还是属于门诊？",
+      "author": "Tigress",
+      "time": "2024/6/15",
+      "source_row_idx": 9825,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9826",
+    "record_id": "d3f38f3f1837fb6e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299891-1-199.html",
+      "title": "71岁的妈妈弥漫大b复发，心情跌入无底深渊",
+      "author": "兔宝宝的春天",
+      "time": "2024/6/15",
+      "source_row_idx": 9826,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9827",
+    "record_id": "92e5f5feb4e7e7d6",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299827-1-17.html",
+      "title": "扁桃体肿物切除后为侵袭性B细胞淋巴瘤，分子检测结果没出，是否尽快做PetCT骨穿",
+      "author": "Tigress",
+      "time": "2024/6/14",
+      "source_row_idx": 9827,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9828",
+    "record_id": "502929170462e9ff",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299772-1-80.html",
+      "title": "cart 回输后啥感觉没有",
+      "author": "6666666",
+      "time": "2024/6/14",
+      "source_row_idx": 9828,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9829",
+    "record_id": "181aa44cd53e200f",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299793-1-118.html",
+      "title": "得利妥",
+      "author": "一场虚惊",
+      "time": "2024/6/14",
+      "source_row_idx": 9829,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9830",
+    "record_id": "76eb70d01026264d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299841-1-154.html",
+      "title": "西达苯胺",
+      "author": "早日康复21",
+      "time": "2024/6/14",
+      "source_row_idx": 9830,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9831",
+    "record_id": "f1f3f63370252663",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299799-1-176.html",
+      "title": "有没有纵隔手术切除肿瘤的？为什么我切除后8个月，也CR了，会感觉胸口闷闷的？",
+      "author": "眺望",
+      "time": "2024/6/14",
+      "source_row_idx": 9831,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9832",
+    "record_id": "9ec7c3f128323267",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299727-1-14.html",
+      "title": "请问需要做中枢预防吗？",
+      "author": "ariron",
+      "time": "2024/6/13",
+      "source_row_idx": 9832,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9833",
+    "record_id": "4c28807af2e7e241",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299718-1-87.html",
+      "title": "很迷茫，伴11q这个种类治愈率高吗？",
+      "author": "伴11q异常高级别",
+      "time": "2024/6/13",
+      "source_row_idx": 9833,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9834",
+    "record_id": "74b37a8aa5b5abea",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299725-1-122.html",
+      "title": "我妈妈准备参加TQB2825临床试验，不知道这个试验风险高吗",
+      "author": "Manson",
+      "time": "2024/6/13",
+      "source_row_idx": 9834,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9835",
+    "record_id": "4afab429967cf05d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299739-1-192.html",
+      "title": "脖子有肿块，快三年了被确诊t淋母淋巴瘤",
+      "author": "新人加入",
+      "time": "2024/6/13",
+      "source_row_idx": 9835,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9836",
+    "record_id": "bef28ab0bcb9a58d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299755-1-195.html",
+      "title": "35岁滤泡淋巴瘤日记5",
+      "author": "无虑人生",
+      "time": "2024/6/13",
+      "source_row_idx": 9836,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9837",
+    "record_id": "40963e7181b8fd3a",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299768-1-210.html",
+      "title": "2次高罗华无效后的pola-br一疗效果",
+      "author": "Bon",
+      "time": "2024/6/13",
+      "source_row_idx": 9837,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP",
+      "骨髓抑制"
+    ],
+    "relations": [
+      [
+        "R-CHOP",
+        "出现副作用",
+        "骨髓抑制"
+      ]
+    ],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9838",
+    "record_id": "fe408786828ada91",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299635-1-30.html",
+      "title": "弥漫大b非生发中心 加cd5阳性 预后怎么样",
+      "author": "Sabеr",
+      "time": "2024/6/12",
+      "source_row_idx": 9838,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9839",
+    "record_id": "ba3b58c4f09b25fe",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299679-1-55.html",
+      "title": "请教弥漫大B化疗后放疗一般放多少次？副作用？",
+      "author": "godfamily",
+      "time": "2024/6/12",
+      "source_row_idx": 9839,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9840",
+    "record_id": "f2547e76d4f51bd4",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299686-1-69.html",
+      "title": "考虑是套淋，有会看的吗？",
+      "author": "#33快点好起来",
+      "time": "2024/6/12",
+      "source_row_idx": 9840,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9841",
+    "record_id": "c4e90c69904dcd2a",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299680-1-208.html",
+      "title": "中期评估5分 医生说不换方案继续rchop+西达",
+      "author": "一个小苏",
+      "time": "2024/6/12",
+      "source_row_idx": 9841,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9842",
+    "record_id": "b82cbbd769b4510a",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299544-1-36.html",
+      "title": "咨询关于上海瑞金医院picc拔管流程",
+      "author": "阿白9876",
+      "time": "2024/6/11",
+      "source_row_idx": 9842,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9843",
+    "record_id": "cf30e466d84bd204",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299571-1-51.html",
+      "title": "请问病友们有没有在维持中，病灶的地方会疼的",
+      "author": "茹裕",
+      "time": "2024/6/11",
+      "source_row_idx": 9843,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9844",
+    "record_id": "76b12d9528c6295f",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299545-1-73.html",
+      "title": "KMT2D基因突变对于套细胞淋巴瘤的影响",
+      "author": "面朝大海111",
+      "time": "2024/6/11",
+      "source_row_idx": 9844,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9845",
+    "record_id": "b7a8d329a21c43c2",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299620-1-178.html",
+      "title": "外周T细胞淋巴瘤chope方案",
+      "author": "外周T非特指2",
+      "time": "2024/6/11",
+      "source_row_idx": 9845,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9846",
+    "record_id": "a638915e83f348d8",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299594-1-187.html",
+      "title": "罗氏高罗华双抗第二次治疗后肿瘤变大了",
+      "author": "少女十八",
+      "time": "2024/6/11",
+      "source_row_idx": 9846,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9847",
+    "record_id": "0365ac7cf6357ab5",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299530-1-76.html",
+      "title": "请问关于EBV阳性弥漫性大B淋巴瘤",
+      "author": "应新",
+      "time": "2024/6/10",
+      "source_row_idx": 9847,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9848",
+    "record_id": "87742d8cd8773044",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299520-1-111.html",
+      "title": "病理出来了，请大家帮看看，有参加艾伯维临床试验的吗",
+      "author": "鲁大师",
+      "time": "2024/6/10",
+      "source_row_idx": 9848,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9849",
+    "record_id": "e62f9f05de605cb8",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299531-1-182.html",
+      "title": "双靶点CARTCD19CD22失败",
+      "author": "时若奔驷",
+      "time": "2024/6/10",
+      "source_row_idx": 9849,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9850",
+    "record_id": "2f77747b7c5855cf",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299528-1-211.html",
+      "title": "肺部感染，高烧",
+      "author": "Zhaoweisen",
+      "time": "2024/6/10",
+      "source_row_idx": 9850,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9851",
+    "record_id": "b23c45085502f3b7",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299419-1-193.html",
+      "title": "我是滤泡淋巴瘤2级4期，覆膜后区3cm肿块压迫输尿管造成左肾积水，怎么选择选？",
+      "author": "郑捷夫",
+      "time": "2024/6/9",
+      "source_row_idx": 9851,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9852",
+    "record_id": "b7c49a0405769890",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299365-1-7.html",
+      "title": "我也回来看看",
+      "author": "mmmmhhh",
+      "time": "2024/6/8",
+      "source_row_idx": 9852,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9853",
+    "record_id": "d71c0c4259522814",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299387-1-193.html",
+      "title": "七疗前的胃镜 巨大胃溃疡 只能多点耐心",
+      "author": "tongyatman",
+      "time": "2024/6/8",
+      "source_row_idx": 9853,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP",
+      "巨大胃溃疡",
+      "胃溃疡"
+    ],
+    "relations": [
+      [
+        "R-CHOP",
+        "出现副作用",
+        "巨大胃溃疡"
+      ],
+      [
+        "R-CHOP",
+        "出现副作用",
+        "胃溃疡"
+      ]
+    ],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9854",
+    "record_id": "f9a1eb809a20b4d3",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299385-1-211.html",
+      "title": "复发！！九年了 该来的终于来了",
+      "author": "青春正步走",
+      "time": "2024/6/8",
+      "source_row_idx": 9854,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9855",
+    "record_id": "da0592476f3054e2",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299291-1-50.html",
+      "title": "标准方案八疗后肺部摄取增高",
+      "author": "不断努力",
+      "time": "2024/6/7",
+      "source_row_idx": 9855,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP",
+      "肺部感染",
+      "肺部摄取增高"
+    ],
+    "relations": [
+      [
+        "R-CHOP",
+        "出现副作用",
+        "肺部感染"
+      ],
+      [
+        "R-CHOP",
+        "出现副作用",
+        "肺部摄取增高"
+      ]
+    ],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9856",
+    "record_id": "bc948caa146bbebf",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299281-1-106.html",
+      "title": "第20年报道！",
+      "author": "墨翟",
+      "time": "2024/6/7",
+      "source_row_idx": 9856,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9857",
+    "record_id": "bbb3ef20ee365519",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299283-1-181.html",
+      "title": "Cart后三个月复查cr，ctdna无残留",
+      "author": "陪爸爸打怪",
+      "time": "2024/6/7",
+      "source_row_idx": 9857,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9858",
+    "record_id": "4aa6b94abc2ab3b0",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299130-1-28.html",
+      "title": "到底用什么方案",
+      "author": "Aa123aa",
+      "time": "2024/6/6",
+      "source_row_idx": 9858,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9859",
+    "record_id": "6280401dd7dfbf18",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299166-1-209.html",
+      "title": "淋巴浆细胞淋巴瘤也分很多种吗？",
+      "author": "铃兰猫猫",
+      "time": "2024/6/6",
+      "source_row_idx": 9859,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9860",
+    "record_id": "e804dcd6f05e9afd",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299181-1-211.html",
+      "title": "刚刚确诊，不知道怎么治疗，在上海哪里治疗比较好",
+      "author": "w和风细雨",
+      "time": "2024/6/6",
+      "source_row_idx": 9860,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9861",
+    "record_id": "47593df916e75b1d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299091-1-19.html",
+      "title": "结疗后一年白细胞还是很低，是骨髓增生异常综合征吗？",
+      "author": "秀子",
+      "time": "2024/6/5",
+      "source_row_idx": 9861,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9862",
+    "record_id": "d2ea5f6bd58a0c52",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299004-1-34.html",
+      "title": "滤泡性淋巴瘤维持期间手肿不灵活是怎么回事",
+      "author": "曾经7654",
+      "time": "2024/6/4",
+      "source_row_idx": 9862,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9863",
+    "record_id": "3ff7451392abe74f",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299026-1-64.html",
+      "title": "儿子才十一岁确诊为，儿童滤泡性淋巴瘤，完全没有概念，哪位大神帮帮我{:悲伤:}",
+      "author": "岚岚岚",
+      "time": "2024/6/4",
+      "source_row_idx": 9863,
+      "quality_tag": "low_density"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9864",
+    "record_id": "c5f7a598318a394c",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298999-1-66.html",
+      "title": "二疗之后消的不多。高侵袭乳腺淋巴瘤。目前rchop方案，需不需要换方案。",
+      "author": "谢沛霖",
+      "time": "2024/6/4",
+      "source_row_idx": 9864,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "高侵袭乳腺淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "高侵袭乳腺淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "高侵袭乳腺淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9865",
+    "record_id": "275bc1580ef79ebe",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299001-1-108.html",
+      "title": "西达本胺",
+      "author": "周大胖",
+      "time": "2024/6/4",
+      "source_row_idx": 9865,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9866",
+    "record_id": "516c3513b7ff7d0d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-299008-1-144.html",
+      "title": "病理报告显示B细胞非霍金淋巴瘤，利妥昔单抗可以报销吗？",
+      "author": "巧乐资1979",
+      "time": "2024/6/4",
+      "source_row_idx": 9866,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9867",
+    "record_id": "082ef473fc15c491",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298923-1-142.html",
+      "title": "CART回输40天，持续发烧第四天",
+      "author": "时若奔驷",
+      "time": "2024/6/3",
+      "source_row_idx": 9867,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9868",
+    "record_id": "3b1a729986b6edce",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298963-1-149.html",
+      "title": "发烧会不会是肿瘤性发热？应该怎么办",
+      "author": "退退褪",
+      "time": "2024/6/3",
+      "source_row_idx": 9868,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9869",
+    "record_id": "ada63ccf84a9d9ad",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298876-1-70.html",
+      "title": "作为一个滤泡性淋巴瘤患者，在观察等待期间是否需要做基因重拍？",
+      "author": "郑捷夫",
+      "time": "2024/6/2",
+      "source_row_idx": 9869,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9870",
+    "record_id": "ad92541fc20d0dfe",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298855-1-120.html",
+      "title": "在哪里可以用CART",
+      "author": "工常方方土",
+      "time": "2024/6/2",
+      "source_row_idx": 9870,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9871",
+    "record_id": "c54f69adc2ea7b48",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298888-1-170.html",
+      "title": "请教大神，这样的病情治愈率高吗？妈妈刚确诊，对这个病不太了解。六神无主了。",
+      "author": "兔妞妞",
+      "time": "2024/6/2",
+      "source_row_idx": 9871,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9872",
+    "record_id": "368086b990fbc816",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298777-1-46.html",
+      "title": "直播回放丨 惰性淋巴瘤的诊疗现状与展望",
+      "author": "KKL",
+      "time": "2024/6/1",
+      "source_row_idx": 9872,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9873",
+    "record_id": "5e69fd61588c6031",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298823-1-220.html",
+      "title": "有知道自体移植好不好的吗",
+      "author": "晴赢",
+      "time": "2024/6/1",
+      "source_row_idx": 9873,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "非霍奇金的侵袭性B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9874",
+    "record_id": "e91aef2f9d40ba30",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298738-1-18.html",
+      "title": "福建省血液科比较厉害的推荐的吗",
+      "author": "吴志标",
+      "time": "2024/5/31",
+      "source_row_idx": 9874,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9875",
+    "record_id": "0f689ebe2fad495b",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298713-1-74.html",
+      "title": "PET/CT结果出来了，请大家帮忙看看，没见过这么高的SUV",
+      "author": "semyin",
+      "time": "2024/5/31",
+      "source_row_idx": 9875,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9876",
+    "record_id": "a21196b56befea2b",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298709-1-88.html",
+      "title": "高级别b淋巴瘤伴11q异常",
+      "author": "吴志标",
+      "time": "2024/5/31",
+      "source_row_idx": 9876,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "高级别b淋巴瘤伴11q异常",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "高级别b淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9877",
+    "record_id": "6a6325399cdaeb78",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298727-1-106.html",
+      "title": "咨询：化疗，放疗结束后纵隔部位为啥还是疼？",
+      "author": "小薇721",
+      "time": "2024/5/31",
+      "source_row_idx": 9877,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9878",
+    "record_id": "781e95320a8767df",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298696-1-142.html",
+      "title": "胃弥漫大B细胞淋巴瘤化疗担心胃穿孔和出血，有没有淋巴瘤同样位置的亲",
+      "author": "ling66",
+      "time": "2024/5/31",
+      "source_row_idx": 9878,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9879",
+    "record_id": "bc53bd530e92a361",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298748-1-169.html",
+      "title": "中药调理靶向药骨髓抑制有用吗 求武汉中医推荐",
+      "author": "陪伴打怪中77",
+      "time": "2024/5/31",
+      "source_row_idx": 9879,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9880",
+    "record_id": "a8513bd508ac550b",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298510-1-130.html",
+      "title": "肺MALT淋巴瘤求助",
+      "author": "tassel",
+      "time": "2024/5/29",
+      "source_row_idx": 9880,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9881",
+    "record_id": "7c2315e79ca23bc5",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298561-1-148.html",
+      "title": "低级别滤泡观察4周年",
+      "author": "傻人有傻福",
+      "time": "2024/5/29",
+      "source_row_idx": 9881,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9882",
+    "record_id": "54d15478c269bf3f",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298567-1-175.html",
+      "title": "求问96小时方案如果不调整剂量会有啥影响吗",
+      "author": "指定能行",
+      "time": "2024/5/29",
+      "source_row_idx": 9882,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9883",
+    "record_id": "bc72637685fa82b8",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298443-1-108.html",
+      "title": "滤泡型淋巴瘤！半年内复发！医生给的方案！怎么选择！",
+      "author": "我们的一家人",
+      "time": "2024/5/28",
+      "source_row_idx": 9883,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "滤泡型淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "滤泡型淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "滤泡型淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9884",
+    "record_id": "170f5456f2b02394",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298467-1-116.html",
+      "title": "纠结中，套淋移植有无必要，求指点！",
+      "author": "非霍奇金套细胞",
+      "time": "2024/5/28",
+      "source_row_idx": 9884,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9885",
+    "record_id": "2dbadaf4cc5e0bb7",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298462-1-121.html",
+      "title": "泽布替尼买三赠一政策",
+      "author": "幸运小孩儿",
+      "time": "2024/5/28",
+      "source_row_idx": 9885,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9886",
+    "record_id": "01377fa70e111e82",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298453-1-177.html",
+      "title": "NKT鼻型淋巴瘤好治吗",
+      "author": "牛蛋子",
+      "time": "2024/5/28",
+      "source_row_idx": 9886,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9887",
+    "record_id": "8193e2220ad89410",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298501-1-183.html",
+      "title": "老妈一疗结束，浙江医保报销比例挺高",
+      "author": "肿瘤君快消失",
+      "time": "2024/5/28",
+      "source_row_idx": 9887,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9888",
+    "record_id": "22ba1cce44de3f65",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298458-1-219.html",
+      "title": "弥漫大B双表达四期",
+      "author": "身体健康平安",
+      "time": "2024/5/28",
+      "source_row_idx": 9888,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP",
+      "下肢水肿"
+    ],
+    "relations": [
+      [
+        "R-CHOP",
+        "出现副作用",
+        "下肢水肿"
+      ]
+    ],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9889",
+    "record_id": "7ddbe7c7ef661885",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298272-1-62.html",
+      "title": "弥漫大b，二线方案r-gdp。",
+      "author": "zzzzzzgy",
+      "time": "2024/5/26",
+      "source_row_idx": 9889,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9890",
+    "record_id": "37c784ead47c272b",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298235-1-82.html",
+      "title": "大神们帮忙看看，TP53突变是否有自体移植必要",
+      "author": "加油吧！老爸！",
+      "time": "2024/5/25",
+      "source_row_idx": 9890,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9891",
+    "record_id": "eb0454ac269a590a",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298192-1-133.html",
+      "title": "结疗后半年，发现口腔软腭溃疡40天，是复发吗",
+      "author": "顺其自然永远CR",
+      "time": "2024/5/25",
+      "source_row_idx": 9891,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9892",
+    "record_id": "1e2d6eb726a1ad39",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298258-1-191.html",
+      "title": "呕吐厉害",
+      "author": "柳柳柳",
+      "time": "2024/5/25",
+      "source_row_idx": 9892,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9893",
+    "record_id": "5360c9fc662bd222",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298195-1-208.html",
+      "title": "这就是命吗",
+      "author": "jiediao",
+      "time": "2024/5/25",
+      "source_row_idx": 9893,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9894",
+    "record_id": "22e2243a4b579530",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298181-1-45.html",
+      "title": "伯基特淋巴瘤结疗一年复查",
+      "author": "伯基特滚蛋",
+      "time": "2024/5/24",
+      "source_row_idx": 9894,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9895",
+    "record_id": "20e8d68f4bc2711e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298153-1-77.html",
+      "title": "异常淋巴细胞1.5 不知道算不算侵犯骨髓",
+      "author": "vaf",
+      "time": "2024/5/24",
+      "source_row_idx": 9895,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9896",
+    "record_id": "d6847cbe01235b08",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298119-1-136.html",
+      "title": "求助大师，用什么方案治疗",
+      "author": "牛牛加油",
+      "time": "2024/5/24",
+      "source_row_idx": 9896,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "非霍奇金滤泡性淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9897",
+    "record_id": "129f9920318cdfc1",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298177-1-214.html",
+      "title": "求答：移植后生育，遗传问题",
+      "author": "小左1",
+      "time": "2024/5/24",
+      "source_row_idx": 9897,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9898",
+    "record_id": "b14e0350eb00cc71",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298122-1-217.html",
+      "title": "双表达弥漫大B治疗方案求助！",
+      "author": "一定柳暗花明",
+      "time": "2024/5/24",
+      "source_row_idx": 9898,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "双表达",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "双表达弥漫大B",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9899",
+    "record_id": "78792041eb0e669f",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298095-1-217.html",
+      "title": "妈妈弥漫大B治疗中",
+      "author": "歆訫馫",
+      "time": "2024/5/24",
+      "source_row_idx": 9899,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9900",
+    "record_id": "b5fda471986c0002",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298068-1-141.html",
+      "title": "弥漫大b临床试验北医三院",
+      "author": "L59",
+      "time": "2024/5/23",
+      "source_row_idx": 9900,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9901",
+    "record_id": "08a5fe717b51d08d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297996-1-154.html",
+      "title": "黏膜相关淋巴组织结外边缘区淋巴瘤刚确诊",
+      "author": "wangwangwang",
+      "time": "2024/5/23",
+      "source_row_idx": 9901,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9902",
+    "record_id": "92c3d5381deec639",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298018-1-156.html",
+      "title": "血母T?滤泡淋巴瘤？",
+      "author": "董爸健康",
+      "time": "2024/5/23",
+      "source_row_idx": 9902,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9903",
+    "record_id": "59157c3a0d1bd02f",
+    "metadata": {
+      "url": "https://www.house086.com/thread-298006-1-201.html",
+      "title": "得了惰性滤泡淋巴瘤，后期治疗费用和工作问题。",
+      "author": "惰性滤泡淋巴瘤z",
+      "time": "2024/5/23",
+      "source_row_idx": 9903,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9904",
+    "record_id": "11d7cb6cb62a0b41",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297957-1-10.html",
+      "title": "惰性滤泡淋巴瘤观察期间去天津➕北京的医院进行了会诊",
+      "author": "惰性滤泡淋巴瘤z",
+      "time": "2024/5/22",
+      "source_row_idx": 9904,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9905",
+    "record_id": "b055094d073bc356",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297975-1-58.html",
+      "title": "有了解北京清河医院的吗",
+      "author": "加油，何大勇",
+      "time": "2024/5/22",
+      "source_row_idx": 9905,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9906",
+    "record_id": "fb68f2026875307c",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297826-1-116.html",
+      "title": "Tp53突变",
+      "author": "妞妞爸爸",
+      "time": "2024/5/21",
+      "source_row_idx": 9906,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9907",
+    "record_id": "ea0e6a4873159b6e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297856-1-153.html",
+      "title": "大咖挂号求助\n北肿朱军老师、宋玉琴老师、北大人民医院杨申淼老师",
+      "author": "小小喵大连",
+      "time": "2024/5/21",
+      "source_row_idx": 9907,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9908",
+    "record_id": "e22745125cb66ea4",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297757-1-172.html",
+      "title": "肺结节手术病理MALT淋巴瘤，目前很迷茫，烦请大家给看一下病情",
+      "author": "OutMan。",
+      "time": "2024/5/20",
+      "source_row_idx": 9908,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9909",
+    "record_id": "71e12c67e7bcd905",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297704-1-57.html",
+      "title": "生命在于折腾！",
+      "author": "顾某人",
+      "time": "2024/5/19",
+      "source_row_idx": 9909,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9910",
+    "record_id": "a3ba2cbfbf35e988",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297686-1-91.html",
+      "title": "胃镜做完免疫组化提示边缘区B细胞淋巴瘤",
+      "author": "jiaren健康就好",
+      "time": "2024/5/19",
+      "source_row_idx": 9910,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9911",
+    "record_id": "8c28d25687105e39",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297661-1-144.html",
+      "title": "利妥昔单抗注射液套淋报销吗？",
+      "author": "baj890906",
+      "time": "2024/5/19",
+      "source_row_idx": 9911,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9912",
+    "record_id": "9e6543c14544581b",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297694-1-159.html",
+      "title": "NKT结疗1年半复查，EB7病毒7.57E+01，正常不？",
+      "author": "看明天",
+      "time": "2024/5/19",
+      "source_row_idx": 9912,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9913",
+    "record_id": "0ac1f3a7b9701402",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297587-1-94.html",
+      "title": "纵隔弥漫大B首次化疗后第三天全身痒",
+      "author": "为女儿争取",
+      "time": "2024/5/18",
+      "source_row_idx": 9913,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9914",
+    "record_id": "b32601a8cb389004",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297645-1-105.html",
+      "title": "滤泡性淋巴瘤常用诊疗名词缩写的含义",
+      "author": "郑捷夫",
+      "time": "2024/5/18",
+      "source_row_idx": 9914,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "滤泡性淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9915",
+    "record_id": "8f700f3eb4e3ba2e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297591-1-130.html",
+      "title": "请各位大神能帮忙解答一下蕈样肉芽肿会影响寿命吗",
+      "author": "加油加油加油加",
+      "time": "2024/5/18",
+      "source_row_idx": 9915,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9916",
+    "record_id": "79d6a59541b50b76",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297605-1-209.html",
+      "title": "11q高级别b细胞淋巴瘤",
+      "author": "妞妞爸爸",
+      "time": "2024/5/18",
+      "source_row_idx": 9916,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9917",
+    "record_id": "249eb9be5c4d99ef",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297524-1-109.html",
+      "title": "套细胞有没有必要做carT？求问大神和友友们！！！",
+      "author": "陪伴打怪中77",
+      "time": "2024/5/17",
+      "source_row_idx": 9917,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP",
+      "感染"
+    ],
+    "relations": [
+      [
+        "R-CHOP",
+        "出现副作用",
+        "感染"
+      ]
+    ],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "套细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "套细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "套细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9918",
+    "record_id": "f89f73e6a3bf0a1a",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297556-1-134.html",
+      "title": "套细胞确认复发这次病灶是皮肤",
+      "author": "时光2022",
+      "time": "2024/5/17",
+      "source_row_idx": 9918,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9919",
+    "record_id": "3b329749baa24917",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297513-1-159.html",
+      "title": "白天不懂夜的黑",
+      "author": "坚强的芦苇",
+      "time": "2024/5/17",
+      "source_row_idx": 9919,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9920",
+    "record_id": "88cd839e9d498b7d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297573-1-181.html",
+      "title": "关于“升白针”小知识",
+      "author": "Elf.",
+      "time": "2024/5/17",
+      "source_row_idx": 9920,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9921",
+    "record_id": "49f592d3f4442236",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297523-1-193.html",
+      "title": "有吃度维利塞胶囊的病友吗",
+      "author": "阳光小可乐",
+      "time": "2024/5/17",
+      "source_row_idx": 9921,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9922",
+    "record_id": "92267c1c99f23c54",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297532-1-208.html",
+      "title": "Fish显示Cmyc断裂 基因检测又说没有重排",
+      "author": "雨过天晴12345",
+      "time": "2024/5/17",
+      "source_row_idx": 9922,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "淋巴瘤",
+        "reason": "entity_not_in_list"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9923",
+    "record_id": "a002d5819a139319",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297529-1-219.html",
+      "title": "紧急求助，妈妈病理刚确诊套细胞淋巴瘤",
+      "author": "太阳222",
+      "time": "2024/5/17",
+      "source_row_idx": 9923,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9924",
+    "record_id": "15b90d7b78184ae0",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297372-1-37.html",
+      "title": "请教关于苯达莫司汀和Cart",
+      "author": "king丶",
+      "time": "2024/5/15",
+      "source_row_idx": 9924,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9925",
+    "record_id": "9ac0530e80fab5ac",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297344-1-43.html",
+      "title": "北京东肿治淋巴瘤应该很厉害了吧？",
+      "author": "wlbt的夜",
+      "time": "2024/5/15",
+      "source_row_idx": 9925,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9926",
+    "record_id": "7ea5959d3e4350cf",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297396-1-56.html",
+      "title": "皮肤淋巴瘤",
+      "author": "龙大宝呗",
+      "time": "2024/5/15",
+      "source_row_idx": 9926,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9927",
+    "record_id": "72f29b52e9efcdfc",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297392-1-196.html",
+      "title": "发烧2天37.3到37.6之间，住院后不发烧但是口腔溃疡，肛门出血",
+      "author": "微笑继续",
+      "time": "2024/5/15",
+      "source_row_idx": 9927,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9929",
+    "record_id": "1e72e3c6064fa440",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297416-1-207.html",
+      "title": "领取人生中最后一个国家级证件",
+      "author": "超级期待永远cr",
+      "time": "2024/5/15",
+      "source_row_idx": 9929,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9930",
+    "record_id": "821f86aabe3564a5",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297293-1-39.html",
+      "title": "NGS二代基因测序结果是不是错了？",
+      "author": "ariron",
+      "time": "2024/5/14",
+      "source_row_idx": 9930,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9931",
+    "record_id": "50a9541a6cecf637",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297314-1-73.html",
+      "title": "等瑞金医院住院通知已一个半月。愁！",
+      "author": "天沐人",
+      "time": "2024/5/14",
+      "source_row_idx": 9931,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9932",
+    "record_id": "aecb1773c85b89ff",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297307-1-124.html",
+      "title": "请问林普利塞有人用过这个药吗",
+      "author": "洋洋洋洋仙子",
+      "time": "2024/5/14",
+      "source_row_idx": 9932,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9933",
+    "record_id": "8783dc43bc97791e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297333-1-169.html",
+      "title": "NKT淋巴瘤医院推荐",
+      "author": "tt111",
+      "time": "2024/5/14",
+      "source_row_idx": 9933,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9934",
+    "record_id": "2dd53ad39f73f8fc",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297159-1-71.html",
+      "title": "升血小板药物有哪些？一文总结，建议收藏！",
+      "author": "Elf.",
+      "time": "2024/5/13",
+      "source_row_idx": 9934,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9935",
+    "record_id": "e0a95ef91c107c07",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297234-1-84.html",
+      "title": "滤泡维持，是否有必要美罗华换佳罗华",
+      "author": "纠结体",
+      "time": "2024/5/13",
+      "source_row_idx": 9935,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9936",
+    "record_id": "9f07374de0bd38d8",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297218-1-109.html",
+      "title": "请大神们帮忙看看，套淋巴瘤，p53突变，母细胞型",
+      "author": "健健康康520",
+      "time": "2024/5/13",
+      "source_row_idx": 9936,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "套淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "套淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "母细胞型",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9937",
+    "record_id": "71c9c9c9ed653300",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297217-1-149.html",
+      "title": "打了短效升白发烧",
+      "author": "逗你玩;",
+      "time": "2024/5/13",
+      "source_row_idx": 9937,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9938",
+    "record_id": "5250e44bef9739fa",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297236-1-156.html",
+      "title": "基因检测CDKN2A缺失",
+      "author": "谢沛霖",
+      "time": "2024/5/13",
+      "source_row_idx": 9938,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9939",
+    "record_id": "d13a32f9a3e05b60",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297189-1-188.html",
+      "title": "所有检查都出来了，分型是血管免疫母细胞性T细胞淋巴瘤，医生说维布妥昔联合CH方案",
+      "author": "雅平安",
+      "time": "2024/5/13",
+      "source_row_idx": 9939,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9940",
+    "record_id": "1dd919e47fc1f7fb",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297167-1-193.html",
+      "title": "新冠二十三天未转阴",
+      "author": "坚强的芦苇",
+      "time": "2024/5/13",
+      "source_row_idx": 9940,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9941",
+    "record_id": "e52c8ddc95372d05",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297134-1-98.html",
+      "title": "花大几千做的PET-CT，一文教你如何读懂报告",
+      "author": "行者72",
+      "time": "2024/5/12",
+      "source_row_idx": 9941,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9942",
+    "record_id": "fb5f4ba444c43131",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297093-1-190.html",
+      "title": "反复高烧6天了，查不到原因，哪位大神救救命",
+      "author": "弥漫淋巴大B",
+      "time": "2024/5/12",
+      "source_row_idx": 9942,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9943",
+    "record_id": "22c3f9eb78ddb8fd",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297066-1-56.html",
+      "title": "请问观察期可以喝点中药调理身体吗？",
+      "author": "sherry12",
+      "time": "2024/5/11",
+      "source_row_idx": 9943,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9944",
+    "record_id": "64f21a0c6539f203",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297078-1-134.html",
+      "title": "吃过西达本胺的朋友，想问问你",
+      "author": "陪妈妈打亖怪兽",
+      "time": "2024/5/11",
+      "source_row_idx": 9944,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9945",
+    "record_id": "870a53f62d9cb0da",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297049-1-170.html",
+      "title": "纵隔弥漫大B淋巴瘤用的是R-CHOP方案加放疗可以吗？",
+      "author": "小薇721",
+      "time": "2024/5/11",
+      "source_row_idx": 9945,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP",
+      "纵隔弥漫大B淋巴瘤"
+    ],
+    "relations": [
+      [
+        "纵隔弥漫大B淋巴瘤",
+        "治疗方案",
+        "R-CHOP"
+      ]
+    ],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "纵隔弥漫大B淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9946",
+    "record_id": "c6e0534a1e0bd236",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297064-1-204.html",
+      "title": "四疗PET-CT评估结果出来了，大神帮忙看看",
+      "author": "MinnieCooper",
+      "time": "2024/5/11",
+      "source_row_idx": 9946,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9947",
+    "record_id": "549ee68c2b28de97",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296960-1-121.html",
+      "title": "汉利康 or美罗华",
+      "author": "芳芳1980",
+      "time": "2024/5/10",
+      "source_row_idx": 9947,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9948",
+    "record_id": "f653b4a5da4b8c9b",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296987-1-126.html",
+      "title": "新人报道，希望有大牛百忙中解答",
+      "author": "MUBICR",
+      "time": "2024/5/10",
+      "source_row_idx": 9948,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP",
+      "胰腺炎"
+    ],
+    "relations": [
+      [
+        "R-CHOP",
+        "出现副作用",
+        "胰腺炎"
+      ]
+    ],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "高侵袭性弥漫大b淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9949",
+    "record_id": "3d7530122f1b48a5",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297004-1-161.html",
+      "title": "维持结束",
+      "author": "大山加油",
+      "time": "2024/5/10",
+      "source_row_idx": 9949,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9950",
+    "record_id": "917806a5b36b80b5",
+    "metadata": {
+      "url": "https://www.house086.com/thread-297008-1-212.html",
+      "title": "96小时方案治疗周期",
+      "author": "上上签吧",
+      "time": "2024/5/10",
+      "source_row_idx": 9950,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9951",
+    "record_id": "f3f17ead8d391830",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296912-1-225.html",
+      "title": "B 细胞淋巴瘤伴嗜血综合症 淋巴瘤疑似三打击",
+      "author": "平安健康雪",
+      "time": "2024/5/9",
+      "source_row_idx": 9951,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9952",
+    "record_id": "567d36223c024328",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296787-1-70.html",
+      "title": "泽布替尼吃了三个月，脑部肿瘤缩小",
+      "author": "liweiqian2",
+      "time": "2024/5/8",
+      "source_row_idx": 9952,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9953",
+    "record_id": "c725d1e42b5ad547",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296822-1-94.html",
+      "title": "确定分型的话一定要切脾吗",
+      "author": "Serein",
+      "time": "2024/5/8",
+      "source_row_idx": 9953,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9955",
+    "record_id": "763e985734ae5448",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296735-1-47.html",
+      "title": "弥漫大B四期四疗后CR",
+      "author": "777昱",
+      "time": "2024/5/7",
+      "source_row_idx": 9955,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9956",
+    "record_id": "16208acbc3c99262",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296760-1-147.html",
+      "title": "是否耐药了？需要换方案吗？",
+      "author": "卢爸crforever",
+      "time": "2024/5/7",
+      "source_row_idx": 9956,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9957",
+    "record_id": "dbfac4ecf6bd152d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296612-1-20.html",
+      "title": "结疗5个月复查pet-ct，好多糖代谢增高",
+      "author": "打怪必胜",
+      "time": "2024/5/6",
+      "source_row_idx": 9957,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9958",
+    "record_id": "ad8410ca2012ebc7",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296659-1-117.html",
+      "title": "有没有外周T吃林普利塞的？",
+      "author": "平安6666",
+      "time": "2024/5/6",
+      "source_row_idx": 9958,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9959",
+    "record_id": "cfcec3d438b71e17",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296648-1-152.html",
+      "title": "这种情况是复发了引起的腹水吗？大家帮我看看呢",
+      "author": "闷声发大财",
+      "time": "2024/5/6",
+      "source_row_idx": 9959,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9960",
+    "record_id": "d94076e49cd33746",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296630-1-206.html",
+      "title": "alk+间变大二疗了",
+      "author": "KkKkkai",
+      "time": "2024/5/6",
+      "source_row_idx": 9960,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9961",
+    "record_id": "8f94aa1609066c6e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296527-1-70.html",
+      "title": "这属于什么型？",
+      "author": "luckylucky722",
+      "time": "2024/5/4",
+      "source_row_idx": 9961,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9962",
+    "record_id": "33002960a6e02c2b",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296525-1-81.html",
+      "title": "造血干细胞移植患者健康饮食宝典",
+      "author": "Elf.",
+      "time": "2024/5/4",
+      "source_row_idx": 9962,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9963",
+    "record_id": "3a11e4401518ab12",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296502-1-162.html",
+      "title": "乳酸脱氢酶455是复发了吗？",
+      "author": "肉嘟嘟",
+      "time": "2024/5/4",
+      "source_row_idx": 9963,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9964",
+    "record_id": "9ff4b70c69217578",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296480-1-162.html",
+      "title": "弥漫大b，非生发中心，tp53突变",
+      "author": "镜亦台",
+      "time": "2024/5/3",
+      "source_row_idx": 9964,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9965",
+    "record_id": "6b095891e7e3fe44",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296385-1-114.html",
+      "title": "眼眶Malt淋巴瘤",
+      "author": "忘记优秀",
+      "time": "2024/5/2",
+      "source_row_idx": 9965,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9966",
+    "record_id": "a8c601a6c9380b03",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296383-1-207.html",
+      "title": "滤泡淋巴瘤fish的bcl2 是阴性，是特殊的滤泡吗？",
+      "author": "曲鹏飞",
+      "time": "2024/5/2",
+      "source_row_idx": 9966,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9967",
+    "record_id": "378ffcbf4b767445",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296363-1-54.html",
+      "title": "腋窝疼怎么回事",
+      "author": "forever}",
+      "time": "2024/5/1",
+      "source_row_idx": 9967,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9968",
+    "record_id": "e07f161146c0bf07",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296329-1-151.html",
+      "title": "想问一下瑞金王黎好还是沈志祥更好",
+      "author": "Serein",
+      "time": "2024/5/1",
+      "source_row_idx": 9968,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9969",
+    "record_id": "2c0cb74eeb885e82",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296284-1-44.html",
+      "title": "弥漫大B双打击后续方案咨询",
+      "author": "Mr.Qin",
+      "time": "2024/4/30",
+      "source_row_idx": 9969,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9970",
+    "record_id": "438cb05ec7de1eac",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296254-1-164.html",
+      "title": "我父亲是鼻腔弥漫大B淋巴瘤 4疗后做的PETCT评分3分",
+      "author": "渣渣辉煌上煌",
+      "time": "2024/4/30",
+      "source_row_idx": 9970,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9971",
+    "record_id": "d45b4461067dc567",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296291-1-211.html",
+      "title": "北大肿瘤朱军教授团队在《柳叶刀•肿瘤学》发文，复发/难治性外周T细胞淋巴瘤有望迎",
+      "author": "Elf.",
+      "time": "2024/4/30",
+      "source_row_idx": 9971,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9972",
+    "record_id": "8945ba4bbc9a7683",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296169-1-66.html",
+      "title": "ALK阴性间变性大细胞淋巴瘤？",
+      "author": "Lee0325",
+      "time": "2024/4/29",
+      "source_row_idx": 9972,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9973",
+    "record_id": "efdf689daecd1390",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296219-1-84.html",
+      "title": "求助大神，输注高罗华后不良反应",
+      "author": "辅先生",
+      "time": "2024/4/29",
+      "source_row_idx": 9973,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9974",
+    "record_id": "45cf53e98da2e8ba",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296218-1-88.html",
+      "title": "7年后，我复发了",
+      "author": "xwx250",
+      "time": "2024/4/29",
+      "source_row_idx": 9974,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9975",
+    "record_id": "a261a6ab20a36fa1",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296055-1-56.html",
+      "title": "关于新冠与淋巴瘤的猜想",
+      "author": "zl007",
+      "time": "2024/4/28",
+      "source_row_idx": 9975,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9976",
+    "record_id": "b5f75ae9b4f75b5e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-296111-1-81.html",
+      "title": "我是如何治疗复发/转化滤泡性淋巴瘤的",
+      "author": "土豪gold",
+      "time": "2024/4/28",
+      "source_row_idx": 9976,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9977",
+    "record_id": "ed7cc0b40075bd08",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295887-1-154.html",
+      "title": "北京方向5月9号进仓了",
+      "author": "北宋豁达的芝麻",
+      "time": "2024/4/25",
+      "source_row_idx": 9977,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9978",
+    "record_id": "28bd0604ee85a1e7",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295889-1-209.html",
+      "title": "求助来那度胺用法",
+      "author": "泡芙啊",
+      "time": "2024/4/25",
+      "source_row_idx": 9978,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9979",
+    "record_id": "134d754dfb057410",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295750-1-29.html",
+      "title": "全身皮肤瘙痒会不会是复发了？",
+      "author": "聆听大海的声音",
+      "time": "2024/4/24",
+      "source_row_idx": 9979,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9980",
+    "record_id": "e7a19dd7a4c27d54",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295801-1-59.html",
+      "title": "ipi4分",
+      "author": "～S.u.nོ",
+      "time": "2024/4/24",
+      "source_row_idx": 9980,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9981",
+    "record_id": "50a982d52a59e70c",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295788-1-133.html",
+      "title": "3A级和1-2级滤泡性淋巴瘤治疗数据对比",
+      "author": "土豪gold",
+      "time": "2024/4/24",
+      "source_row_idx": 9981,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "滤泡性淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "FL1-2",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "FL3a",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "滤泡性淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "FL3a",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "滤泡性淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "FL3a",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "FL1-2",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9982",
+    "record_id": "b7ac6befc5c90ed9",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295763-1-145.html",
+      "title": "听说淋巴瘤患者不能提重物？",
+      "author": "awllzr",
+      "time": "2024/4/24",
+      "source_row_idx": 9982,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9983",
+    "record_id": "f7c0cc0046208626",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295741-1-149.html",
+      "title": "请教各位大佬，多柔比星与表柔比星的区别",
+      "author": "茉莉让我们相遇",
+      "time": "2024/4/24",
+      "source_row_idx": 9983,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9984",
+    "record_id": "741652311b55f959",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295688-1-48.html",
+      "title": "弥漫大b双表达RZC方案，预后怎么样",
+      "author": "坚强的果果妈妈",
+      "time": "2024/4/23",
+      "source_row_idx": 9984,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9985",
+    "record_id": "504be0c8f66e6f4b",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295655-1-64.html",
+      "title": "更新一下中枢患者塞替派报销问题（2024年4月）",
+      "author": "雪碧666",
+      "time": "2024/4/23",
+      "source_row_idx": 9985,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9986",
+    "record_id": "16e3e01e5721e9cf",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295664-1-197.html",
+      "title": "家庭困难求助",
+      "author": "yfz珍",
+      "time": "2024/4/23",
+      "source_row_idx": 9986,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "淋巴瘤",
+        "reason": "entity_not_in_list"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9987",
+    "record_id": "b7faeaedac1121c0",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295683-1-214.html",
+      "title": "淋巴瘤进实验组有什么利与弊？",
+      "author": "天道眷顾",
+      "time": "2024/4/23",
+      "source_row_idx": 9987,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9988",
+    "record_id": "8be890edc0415dba",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295641-1-16.html",
+      "title": "肿瘤标志物丨β2-微球蛋白在恶性血液疾病中的临床意义\n\n原创 肥乙 梅斯血液新前",
+      "author": "福寿草",
+      "time": "2024/4/22",
+      "source_row_idx": 9988,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫性大 B 细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9989",
+    "record_id": "2b4d10a876d66ade",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295589-1-182.html",
+      "title": "临时有事，晚几天化疗会影响疗效吗？\n\n中国医学论坛报今日肿瘤",
+      "author": "福寿草",
+      "time": "2024/4/22",
+      "source_row_idx": 9989,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9990",
+    "record_id": "4122e818acf39359",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295540-1-121.html",
+      "title": "美罗华国产和纯进口区别",
+      "author": "刘先生哦",
+      "time": "2024/4/21",
+      "source_row_idx": 9990,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9991",
+    "record_id": "05f4ce6aebd2b6dd",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295508-1-141.html",
+      "title": "间变大alk阴性自提后复发",
+      "author": "沉溺的爱",
+      "time": "2024/4/21",
+      "source_row_idx": 9991,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9992",
+    "record_id": "c121173123ba3b64",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295431-1-13.html",
+      "title": "NOTCH1突变，N1亚型，二疗是不是该换方案？",
+      "author": "ariron",
+      "time": "2024/4/20",
+      "source_row_idx": 9992,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "DLBCL",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "N1亚型",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "N1亚型",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9993",
+    "record_id": "d3cc69fc9ab5cd0b",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295457-1-57.html",
+      "title": "请问怎么才能买到便宜点的奥布替尼",
+      "author": "沉着应对123",
+      "time": "2024/4/20",
+      "source_row_idx": 9993,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9994",
+    "record_id": "d9dfc81816cb0b05",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295399-1-44.html",
+      "title": "高子芬教授也确诊不了，咋搞啊",
+      "author": "干就完了",
+      "time": "2024/4/19",
+      "source_row_idx": 9994,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9995",
+    "record_id": "309b8fa557846a49",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295353-1-56.html",
+      "title": "弥漫大B二线治疗后求助",
+      "author": "20230407",
+      "time": "2024/4/19",
+      "source_row_idx": 9995,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_9996",
+    "record_id": "55a0571b19a6be11",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295361-1-176.html",
+      "title": "弥漫大b，8次化疗+自体骨髓移植后，是否有必要奥布替尼巩固一年",
+      "author": "DLVictory",
+      "time": "2024/4/19",
+      "source_row_idx": 9996,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9997",
+    "record_id": "c69d4757f562eadb",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295302-1-49.html",
+      "title": "增强ct显示脾没有明显异常密度影但是脾大",
+      "author": "陪伴打怪中77",
+      "time": "2024/4/18",
+      "source_row_idx": 9997,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9998",
+    "record_id": "105e5fa2d56d4c0d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295194-1-7.html",
+      "title": "肺部MALT淋巴瘤",
+      "author": "tassel",
+      "time": "2024/4/17",
+      "source_row_idx": 9998,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_9999",
+    "record_id": "10845945764846ca",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295187-1-103.html",
+      "title": "六疗后",
+      "author": "礼物",
+      "time": "2024/4/17",
+      "source_row_idx": 9999,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10000",
+    "record_id": "949a41e281cc0a4f",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295203-1-132.html",
+      "title": "药物的血液毒性该如何处理？",
+      "author": "Elf.",
+      "time": "2024/4/17",
+      "source_row_idx": 10000,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10001",
+    "record_id": "befd9759c0e9de8c",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295082-1-33.html",
+      "title": "血管免疫母细胞T细胞淋巴瘤自体移植出仓5个月复查PETCT评分5是复发了吗？",
+      "author": "蝶舞重生",
+      "time": "2024/4/16",
+      "source_row_idx": 10001,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10002",
+    "record_id": "6b94b3fb1f817269",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295079-1-162.html",
+      "title": "感谢之家的精心组织，为Pr患者解惑。",
+      "author": "平安喜乐宝贝儿",
+      "time": "2024/4/16",
+      "source_row_idx": 10002,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "滤泡性淋巴瘤3A四期",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_10003",
+    "record_id": "2ae5777c3d91284d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295059-1-198.html",
+      "title": "中枢淋巴瘤一定要做cart吗",
+      "author": "米米米米米",
+      "time": "2024/4/16",
+      "source_row_idx": 10003,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10004",
+    "record_id": "4a5c7b90d524f6fe",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294990-1-156.html",
+      "title": "结疗后关节疼是怎么回事",
+      "author": "加油，何大勇",
+      "time": "2024/4/15",
+      "source_row_idx": 10004,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10005",
+    "record_id": "ecae25ef1041acaf",
+    "metadata": {
+      "url": "https://www.house086.com/thread-295000-1-213.html",
+      "title": "病友们，想咨询一下保险的事",
+      "author": "坚强的石头呀",
+      "time": "2024/4/15",
+      "source_row_idx": 10005,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10006",
+    "record_id": "7211ba4007cc67f0",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294939-1-105.html",
+      "title": "滤泡复发概率",
+      "author": "Lyc111334",
+      "time": "2024/4/14",
+      "source_row_idx": 10006,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10007",
+    "record_id": "115d76c8808b4e57",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294878-1-26.html",
+      "title": "眼眶淋巴瘤是长在眼袋那里吗？",
+      "author": "还有明天",
+      "time": "2024/4/13",
+      "source_row_idx": 10007,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10008",
+    "record_id": "2eee7f41c216bb6b",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294841-1-158.html",
+      "title": "nkt淋巴瘤eb病毒高的问题",
+      "author": "归来2023",
+      "time": "2024/4/13",
+      "source_row_idx": 10008,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10009",
+    "record_id": "e862852fa2afa092",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294818-1-175.html",
+      "title": "确诊边缘区淋巴瘤",
+      "author": "平平安安幸福",
+      "time": "2024/4/13",
+      "source_row_idx": 10009,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10010",
+    "record_id": "a4670ee5cb711584",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294759-1-99.html",
+      "title": "最近有可进的双抗实验组吗？",
+      "author": "Bon",
+      "time": "2024/4/12",
+      "source_row_idx": 10010,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10011",
+    "record_id": "207b5aca87f776d9",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294784-1-103.html",
+      "title": "考虑richter，之前无sll/cll，需要重新做病理么？",
+      "author": "Nick.周",
+      "time": "2024/4/12",
+      "source_row_idx": 10011,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10012",
+    "record_id": "05817e59eb2f1f48",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294674-1-66.html",
+      "title": "同情CART一个月复查，T细胞拷贝数为0",
+      "author": "好听的风",
+      "time": "2024/4/11",
+      "source_row_idx": 10012,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10013",
+    "record_id": "85485902334498e6",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294701-1-140.html",
+      "title": "努力",
+      "author": "瘤与人共生",
+      "time": "2024/4/11",
+      "source_row_idx": 10013,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10014",
+    "record_id": "0bfb7c23242669f6",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294683-1-173.html",
+      "title": "EB阳性炎性滤泡树突状细胞肉瘤",
+      "author": "一念如愿",
+      "time": "2024/4/11",
+      "source_row_idx": 10014,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10015",
+    "record_id": "75419c22a25239a4",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294686-1-190.html",
+      "title": "滤泡性淋巴瘤，泽布替尼",
+      "author": "微笑的胖子",
+      "time": "2024/4/11",
+      "source_row_idx": 10015,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10016",
+    "record_id": "dd4c905ee365d21d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294614-1-134.html",
+      "title": "Malt边缘肺粘膜惰性淋巴瘤",
+      "author": "祝老爸早日Cr",
+      "time": "2024/4/10",
+      "source_row_idx": 10016,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10017",
+    "record_id": "d871b27d1f941b71",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294557-1-18.html",
+      "title": "复发难治",
+      "author": "哆哆1",
+      "time": "2024/4/9",
+      "source_row_idx": 10017,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10018",
+    "record_id": "e0b64799df9947e5",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294518-1-83.html",
+      "title": "又出现了盗汗和咳嗽会是肿瘤进展了吗？",
+      "author": "DQ菌",
+      "time": "2024/4/9",
+      "source_row_idx": 10018,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10019",
+    "record_id": "e8fe72cc892a717e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294419-1-68.html",
+      "title": "妈妈肠梗阻术后PETCT和骨髓的报告 可以麻烦大家帮忙看看吗",
+      "author": "yqdhhqld",
+      "time": "2024/4/8",
+      "source_row_idx": 10019,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10020",
+    "record_id": "9ea2ed518ba39461",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294375-1-49.html",
+      "title": "推迟采干细胞会有什么不好的影响?",
+      "author": "DQ菌",
+      "time": "2024/4/7",
+      "source_row_idx": 10020,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10021",
+    "record_id": "eb881e8e0d83efa6",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294391-1-54.html",
+      "title": "血管内大B，结疗后需要PD-1 维持吗？",
+      "author": "LY-88",
+      "time": "2024/4/7",
+      "source_row_idx": 10021,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "血管内大B淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "血管内大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "血管内大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_10022",
+    "record_id": "e7e53169c616e963",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294313-1-11.html",
+      "title": "升白针 白细胞高 发烧",
+      "author": "好运58",
+      "time": "2024/4/6",
+      "source_row_idx": 10022,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10023",
+    "record_id": "a9b9d4c905bda91d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294321-1-165.html",
+      "title": "急问：发烧38.5怎么办？",
+      "author": "嘟嘟乖",
+      "time": "2024/4/6",
+      "source_row_idx": 10023,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10024",
+    "record_id": "6276e318d82dd69e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294300-1-169.html",
+      "title": "nkt 淋巴瘤鼻型 两次培门冬化疗后出现静脉窦血栓",
+      "author": "金文浩",
+      "time": "2024/4/6",
+      "source_row_idx": 10024,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10025",
+    "record_id": "03cff433388b7832",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294301-1-200.html",
+      "title": "低级别滤泡GB方案一疗协和住院记录",
+      "author": "新泡",
+      "time": "2024/4/6",
+      "source_row_idx": 10025,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10026",
+    "record_id": "7ffac9c9918a0c41",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294199-1-53.html",
+      "title": "有没有化疗期间蛋白粉推荐",
+      "author": "平安喜乐.",
+      "time": "2024/4/5",
+      "source_row_idx": 10026,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10027",
+    "record_id": "6d7eededdeba95a3",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294230-1-55.html",
+      "title": "肿瘤患者真正该忌口的，是这6类食物\n\n美中嘉和肿瘤防治:",
+      "author": "福寿草",
+      "time": "2024/4/5",
+      "source_row_idx": 10027,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10028",
+    "record_id": "e50af3239b1137a6",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294249-1-97.html",
+      "title": "寻找原发性皮肤间变大细胞淋巴瘤病友",
+      "author": "Boom",
+      "time": "2024/4/5",
+      "source_row_idx": 10028,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10029",
+    "record_id": "63678ec0a97bd2d3",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294078-1-21.html",
+      "title": "弥漫性大B淋巴瘤，初治，使用Glofitamab联合Pola-R-CHP方案。",
+      "author": "辅先生",
+      "time": "2024/4/3",
+      "source_row_idx": 10029,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫性大B淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫性大B淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫性大B淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_10030",
+    "record_id": "4974527c735a3fdb",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294097-1-195.html",
+      "title": "c_myc、bcl2 、bcl6三个都是阳性 是不是很不好啊  是双表达吗",
+      "author": "于佳嗯呐",
+      "time": "2024/4/3",
+      "source_row_idx": 10030,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10031",
+    "record_id": "dd69d208b2d7dddf",
+    "metadata": {
+      "url": "https://www.house086.com/thread-294032-1-60.html",
+      "title": "抽血前喝了口水，体检结果就不准了？哪些体检需要“空腹”？一文盘点！\n\n 梅斯血液",
+      "author": "福寿草",
+      "time": "2024/4/2",
+      "source_row_idx": 10031,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10032",
+    "record_id": "7fbf993cabded894",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293992-1-138.html",
+      "title": "胃肠道惰性T细胞淋巴瘤，这种类型好治吗？一般用什么方案？麻烦看看",
+      "author": "蓝色充电宝",
+      "time": "2024/4/2",
+      "source_row_idx": 10032,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10033",
+    "record_id": "0159bd451dd20e24",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293995-1-167.html",
+      "title": "tp53突变 CD30灶状+ 地西他滨+CD30单抗",
+      "author": "平安6666",
+      "time": "2024/4/2",
+      "source_row_idx": 10033,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10034",
+    "record_id": "543af7baac090947",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293896-1-99.html",
+      "title": "化疗结疗后身体发痒，请问大家有没有相同症状",
+      "author": "滚吧淋巴瘤",
+      "time": "2024/4/1",
+      "source_row_idx": 10034,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10035",
+    "record_id": "88b376e822e7ad62",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293923-1-115.html",
+      "title": "疑似惰性滤泡，pet显示颈部腋下有淋巴结，浅表层查体未发现（表面摸不到）",
+      "author": "卡壳了",
+      "time": "2024/4/1",
+      "source_row_idx": 10035,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10036",
+    "record_id": "329b1c8ea1f8022c",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293935-1-179.html",
+      "title": "红药水心脏毒性",
+      "author": "桃李TAOLI",
+      "time": "2024/4/1",
+      "source_row_idx": 10036,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10037",
+    "record_id": "e3853201e111820e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293881-1-97.html",
+      "title": "倾向边缘区淋巴瘤（颌下），求教治疗方案",
+      "author": "平平安安幸福",
+      "time": "2024/3/31",
+      "source_row_idx": 10037,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10038",
+    "record_id": "ba98ad624a801736",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293846-1-114.html",
+      "title": "有没有去世的病友家属群，谢谢大家",
+      "author": "请帮帮我妈妈",
+      "time": "2024/3/31",
+      "source_row_idx": 10038,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10039",
+    "record_id": "93588674134fdb82",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293883-1-128.html",
+      "title": "EBV大B复发，二线治疗4次有效，后续怎么办？",
+      "author": "陶T",
+      "time": "2024/3/31",
+      "source_row_idx": 10039,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "EBV大B",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "EBV大B",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_10040",
+    "record_id": "ade6fe4085686948",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293873-1-209.html",
+      "title": "杨申淼清河",
+      "author": "～S.u.nོ",
+      "time": "2024/3/31",
+      "source_row_idx": 10040,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10041",
+    "record_id": "8e56ba2a85324bce",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293776-1-42.html",
+      "title": "现在北医三院住院要等多久？",
+      "author": "ariron",
+      "time": "2024/3/30",
+      "source_row_idx": 10041,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10042",
+    "record_id": "f8808cce81992fcb",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293834-1-169.html",
+      "title": "化疗骨髓抑制，到底「抑制」的是什么？\n\n梅斯血液新前沿:",
+      "author": "福寿草",
+      "time": "2024/3/30",
+      "source_row_idx": 10042,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10043",
+    "record_id": "08a1fdd2915ea330",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293780-1-184.html",
+      "title": "间变大移植后复发了怎么办，",
+      "author": "寒窑里的向日葵",
+      "time": "2024/3/30",
+      "source_row_idx": 10043,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10044",
+    "record_id": "67084b2ec56234dd",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293720-1-57.html",
+      "title": "求助求助求助",
+      "author": "阿白Chloe",
+      "time": "2024/3/29",
+      "source_row_idx": 10044,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10045",
+    "record_id": "98872a6a63d88a6e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293727-1-105.html",
+      "title": "滤泡性淋巴瘤连续治疗的管理和临床结果的回顾性分析（R/...",
+      "author": "土豪gold",
+      "time": "2024/3/29",
+      "source_row_idx": 10045,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10046",
+    "record_id": "04bd00494bfe5c97",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293764-1-113.html",
+      "title": "ALK阴性间变大细胞淋巴瘤",
+      "author": "丰123",
+      "time": "2024/3/29",
+      "source_row_idx": 10046,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10047",
+    "record_id": "ae6be0fb01ce0782",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293773-1-140.html",
+      "title": "肿瘤康复期不可大意，照着最新指南补充营养！\n\n医脉通肿瘤科",
+      "author": "福寿草",
+      "time": "2024/3/29",
+      "source_row_idx": 10047,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10048",
+    "record_id": "81c7ac6e1fc52e8e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293705-1-162.html",
+      "title": "c-myc 10%，Bcl-2 90%， Bcl-6 80%，是双表达吗？",
+      "author": "ariron",
+      "time": "2024/3/29",
+      "source_row_idx": 10048,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10049",
+    "record_id": "1c90260589554223",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293702-1-184.html",
+      "title": "惰性淋巴瘤，有没有086自行变小的？",
+      "author": "卡壳了",
+      "time": "2024/3/29",
+      "source_row_idx": 10049,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10050",
+    "record_id": "a73d4c775bfbc71a",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293594-1-117.html",
+      "title": "新人求助@橙色雨丝，病理显示malt局灶性转大B",
+      "author": "早康复m",
+      "time": "2024/3/27",
+      "source_row_idx": 10050,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_10051",
+    "record_id": "eae0bdd57be4c2c2",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293568-1-168.html",
+      "title": "新人求助@橙色雨丝，胃部弥漫大b淋巴瘤，化疗是否有胃穿孔及出血风险？",
+      "author": "ddeemmii",
+      "time": "2024/3/27",
+      "source_row_idx": 10051,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10052",
+    "record_id": "09ed358f34fec9af",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293589-1-196.html",
+      "title": "请问得淋巴瘤和性格/脾气有关吗？",
+      "author": "cheflovski",
+      "time": "2024/3/27",
+      "source_row_idx": 10052,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10053",
+    "record_id": "fc7d3be66c76b616",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293545-1-200.html",
+      "title": "妈妈恢复得还不错，开心ing",
+      "author": "微微2021",
+      "time": "2024/3/27",
+      "source_row_idx": 10053,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10054",
+    "record_id": "27b7b3848e0fb08e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293523-1-62.html",
+      "title": "血管免疫母T细胞淋巴瘤",
+      "author": "宁夏1234",
+      "time": "2024/3/26",
+      "source_row_idx": 10054,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10055",
+    "record_id": "84472f8c423ceb78",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293514-1-176.html",
+      "title": "专家共识 | 淋巴细胞亚群检测在血液肿瘤中应用的专家共识\n\n原创 国际检验医学杂",
+      "author": "福寿草",
+      "time": "2024/3/26",
+      "source_row_idx": 10055,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10056",
+    "record_id": "7ebb7dbb6c2a9cc1",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293402-1-93.html",
+      "title": "请问NK/T 复查EB病毒，查血浆还是全血还是血清？",
+      "author": "Ludan",
+      "time": "2024/3/25",
+      "source_row_idx": 10056,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10057",
+    "record_id": "f547e0c499969c5d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293363-1-85.html",
+      "title": "痒痒痒！肿瘤患者皮肤瘙痒怎么办？你想知道的这里都有！\n\n原创 陈博士团队 谈癌论",
+      "author": "福寿草",
+      "time": "2024/3/24",
+      "source_row_idx": 10057,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10058",
+    "record_id": "03ade4bbf2160a59",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293337-1-136.html",
+      "title": "年夜饭奖品",
+      "author": "飞",
+      "time": "2024/3/24",
+      "source_row_idx": 10058,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10059",
+    "record_id": "2d39fd5898038ee2",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293333-1-176.html",
+      "title": "天津血研所可以线上问诊吗",
+      "author": "青草葳蕤",
+      "time": "2024/3/24",
+      "source_row_idx": 10059,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10060",
+    "record_id": "1894c9c89184a166",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293253-1-10.html",
+      "title": "新冠肺炎",
+      "author": "开心l",
+      "time": "2024/3/22",
+      "source_row_idx": 10060,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10061",
+    "record_id": "563163598a99fa67",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293169-1-50.html",
+      "title": "弥漫大b，EZB分型，TP53突变影响预后吗",
+      "author": "顏yylalala",
+      "time": "2024/3/22",
+      "source_row_idx": 10061,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "弥漫大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_10062",
+    "record_id": "14f13b54f713d049",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293247-1-142.html",
+      "title": "有没有在长沙的病友",
+      "author": "可恶啊",
+      "time": "2024/3/22",
+      "source_row_idx": 10062,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10063",
+    "record_id": "48ea64b6ad17eaec",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293227-1-149.html",
+      "title": "肿瘤感觉又能摸得到了。去三疗，肺炎！天要绝我啊",
+      "author": "月巴仔",
+      "time": "2024/3/22",
+      "source_row_idx": 10063,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10064",
+    "record_id": "f35ee74afcc5a154",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293142-1-154.html",
+      "title": "滤泡观察8年，骨髓未侵犯～",
+      "author": "春天的春",
+      "time": "2024/3/21",
+      "source_row_idx": 10064,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10065",
+    "record_id": "102eda2a2d2f650b",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293018-1-35.html",
+      "title": "华西哪个医生好 求推荐",
+      "author": "阿港",
+      "time": "2024/3/20",
+      "source_row_idx": 10065,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10066",
+    "record_id": "0721ff55d00d8353",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293078-1-64.html",
+      "title": "双抗Epkinly（epcoritamab）获美FDA加速批准",
+      "author": "常春藤2027",
+      "time": "2024/3/20",
+      "source_row_idx": 10066,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10067",
+    "record_id": "0e4675812c02a393",
+    "metadata": {
+      "url": "https://www.house086.com/thread-293031-1-139.html",
+      "title": "68岁老人维持治疗",
+      "author": "以爱为家",
+      "time": "2024/3/20",
+      "source_row_idx": 10067,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10068",
+    "record_id": "1ab11e42e2952771",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292943-1-172.html",
+      "title": "利妥昔单抗进口和国产有区别吗？",
+      "author": "5177",
+      "time": "2024/3/19",
+      "source_row_idx": 10068,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10069",
+    "record_id": "78e16bf4d722ccc5",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292923-1-54.html",
+      "title": "求教",
+      "author": "绿色",
+      "time": "2024/3/18",
+      "source_row_idx": 10069,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10070",
+    "record_id": "b733f829ab0eef44",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292916-1-87.html",
+      "title": "求病友帮忙指导，alk阴性间变大细胞淋巴瘤",
+      "author": "小詹",
+      "time": "2024/3/18",
+      "source_row_idx": 10070,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10071",
+    "record_id": "620ea3af0040e5aa",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292922-1-134.html",
+      "title": "原发纵膈弥漫大B细胞淋巴瘤，二疗后肿块消失。",
+      "author": "地表最强王者",
+      "time": "2024/3/18",
+      "source_row_idx": 10071,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10072",
+    "record_id": "ee27a8e5def16de3",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292906-1-211.html",
+      "title": "请问一下病理显示alk阳淋巴瘤，petct显示1分，是什么意思？",
+      "author": "恩雅",
+      "time": "2024/3/18",
+      "source_row_idx": 10072,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10073",
+    "record_id": "cbe16acbe8cd2676",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292827-1-30.html",
+      "title": "结外边缘区淋巴瘤转化弥漫大B的机率多大？",
+      "author": "5177",
+      "time": "2024/3/17",
+      "source_row_idx": 10073,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10074",
+    "record_id": "8c66d496b4ece84a",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292840-1-60.html",
+      "title": "一文讲清：输液港 PICC的优缺点，维护，注意事项等知识\n\n原创 蒋金妍",
+      "author": "福寿草",
+      "time": "2024/3/17",
+      "source_row_idx": 10074,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10075",
+    "record_id": "20de95b74e5fc37a",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292753-1-11.html",
+      "title": "原发纵隔大b治疗之路",
+      "author": "百事可乐123",
+      "time": "2024/3/16",
+      "source_row_idx": 10075,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10076",
+    "record_id": "07600ec6d44b8e01",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292724-1-46.html",
+      "title": "四疗结束，pet评分一分，大神帮忙看看，一般后续怎么治疗，感谢感谢",
+      "author": "走街",
+      "time": "2024/3/15",
+      "source_row_idx": 10076,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10077",
+    "record_id": "15ba3df4c1fcd88e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292669-1-80.html",
+      "title": "双打击二疗效果不明显，咨询方案选择",
+      "author": "Mr.Qin",
+      "time": "2024/3/15",
+      "source_row_idx": 10077,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10078",
+    "record_id": "2995110453488b36",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292731-1-176.html",
+      "title": "家人刚确诊外周T细胞淋巴瘤，请大家给点建议",
+      "author": "salud929",
+      "time": "2024/3/15",
+      "source_row_idx": 10078,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10079",
+    "record_id": "fe683dab9ee87216",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292638-1-66.html",
+      "title": "给大家打个气",
+      "author": "凌。",
+      "time": "2024/3/14",
+      "source_row_idx": 10079,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "大B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_10080",
+    "record_id": "14f14f9608dcbad6",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292608-1-108.html",
+      "title": "复查新长了一颗淋巴结",
+      "author": "CRcr永远",
+      "time": "2024/3/14",
+      "source_row_idx": 10080,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10081",
+    "record_id": "d1ff978e0eb092ef",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292572-1-45.html",
+      "title": "求助求助 老婆化疗三次后感染了新冠和腺病毒 目前已经高烧11天了",
+      "author": "临沂kk",
+      "time": "2024/3/13",
+      "source_row_idx": 10081,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10082",
+    "record_id": "011ae9d79beecbd1",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292517-1-52.html",
+      "title": "化疗后手关节酸痛，膝盖疼，脚后跟疼，查了也没风湿，有相同的吗？这是怎么了？",
+      "author": "坚强的芦苇",
+      "time": "2024/3/13",
+      "source_row_idx": 10082,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10083",
+    "record_id": "62bb1ddcdf507a3c",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292547-1-97.html",
+      "title": "纵膈大b复发了，求助",
+      "author": "羊小豚。",
+      "time": "2024/3/13",
+      "source_row_idx": 10083,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10084",
+    "record_id": "4dd5c1ee28646641",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292539-1-186.html",
+      "title": "边缘区复发率高吗",
+      "author": "藝豪",
+      "time": "2024/3/13",
+      "source_row_idx": 10084,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "边缘区淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "边缘区B细胞淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_10085",
+    "record_id": "083d0b30c34035b6",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292461-1-154.html",
+      "title": "京东上的西达苯胺能买吗",
+      "author": "Be_healthy",
+      "time": "2024/3/12",
+      "source_row_idx": 10085,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10086",
+    "record_id": "897f3734f6ad78d7",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292486-1-198.html",
+      "title": "求助做cart 推荐的医院",
+      "author": "柿子hhhh",
+      "time": "2024/3/12",
+      "source_row_idx": 10086,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10087",
+    "record_id": "1818950588877350",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292477-1-209.html",
+      "title": "间变大需要检测EB病毒么？",
+      "author": "killer600",
+      "time": "2024/3/12",
+      "source_row_idx": 10087,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10088",
+    "record_id": "fcd2ed7468e16dd1",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292508-1-210.html",
+      "title": "系统间变大结疗一个多月复发到皮肤，请问要用什么方案？",
+      "author": "恩雅",
+      "time": "2024/3/12",
+      "source_row_idx": 10088,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10089",
+    "record_id": "7060c2d3d026a31e",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292416-1-198.html",
+      "title": "最常见的几种感冒药，竟能导致血液病复发加重？\n\n肥乙 梅斯血液新前沿",
+      "author": "福寿草",
+      "time": "2024/3/11",
+      "source_row_idx": 10089,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10090",
+    "record_id": "e9485483daca8b99",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292228-1-172.html",
+      "title": "有没有纵隔原发康复很久的男性同胞，来给男性同胞打打气",
+      "author": "Futures",
+      "time": "2024/3/9",
+      "source_row_idx": 10090,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10091",
+    "record_id": "b8ea660349e48a93",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292142-1-136.html",
+      "title": "祝弥漫大B男神女神们 女神节快乐～",
+      "author": "故乡的云呢",
+      "time": "2024/3/8",
+      "source_row_idx": 10091,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10092",
+    "record_id": "c7d0b3f6c8a7f122",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292160-1-187.html",
+      "title": "想请教下大家一个问题",
+      "author": "温温热热的阳光",
+      "time": "2024/3/8",
+      "source_row_idx": 10092,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10093",
+    "record_id": "3ce815949380f266",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292093-1-40.html",
+      "title": "弥漫大B细胞淋巴瘤 是在南昌治疗还是在上海瑞金医院治疗？",
+      "author": "汉尼拔不出来",
+      "time": "2024/3/7",
+      "source_row_idx": 10093,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10094",
+    "record_id": "70da49daccf94993",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292055-1-97.html",
+      "title": "滤泡淋巴瘤治疗方案GB GR CHOP",
+      "author": "H蝴蝶",
+      "time": "2024/3/7",
+      "source_row_idx": 10094,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "滤泡淋巴瘤",
+        "reason": "outside_rchop_focus"
+      },
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "滤泡性淋巴瘤",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_10095",
+    "record_id": "89cde1e56b92b56b",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292047-1-143.html",
+      "title": "脾边缘区复发",
+      "author": "。。。1",
+      "time": "2024/3/7",
+      "source_row_idx": 10095,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10096",
+    "record_id": "05e740188e112542",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292067-1-179.html",
+      "title": "观察两年半，我又来了",
+      "author": "如风123",
+      "time": "2024/3/7",
+      "source_row_idx": 10096,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10097",
+    "record_id": "613dbe73be0b43de",
+    "metadata": {
+      "url": "https://www.house086.com/thread-292101-1-180.html",
+      "title": "滤泡性淋巴瘤1-2级分期I-II期放疗是否尽早？",
+      "author": "Liuxx",
+      "time": "2024/3/7",
+      "source_row_idx": 10097,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10098",
+    "record_id": "5586f176107e1816",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291932-1-87.html",
+      "title": "70%的美国肿瘤患者选择做放疗，真相只有一个！\n\nOncology学术在线",
+      "author": "福寿草",
+      "time": "2024/3/5",
+      "source_row_idx": 10098,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10099",
+    "record_id": "6b6943f7f173ce35",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291907-1-103.html",
+      "title": "弥漫大B，MCD型，CD79B突变，一定要吃btK抑制剂吗？",
+      "author": "好听的风",
+      "time": "2024/3/5",
+      "source_row_idx": 10099,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10100",
+    "record_id": "a32544335630f2c7",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291890-1-189.html",
+      "title": "滤泡转大B六疗结束pet ct 1分还需要再放疗巩固么",
+      "author": "乌兰",
+      "time": "2024/3/5",
+      "source_row_idx": 10100,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10101",
+    "record_id": "81ba77e75640f67d",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291700-1-102.html",
+      "title": "我老婆三个月前去世了",
+      "author": "不需昵称",
+      "time": "2024/3/2",
+      "source_row_idx": 10101,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [
+      "R-CHOP"
+    ],
+    "entities": [
+      "R-CHOP"
+    ],
+    "relations": [],
+    "dropped_relations": [
+      {
+        "subject": "R-CHOP",
+        "predicate": "治疗方案",
+        "object": "双打击",
+        "reason": "outside_rchop_focus"
+      }
+    ]
+  },
+  {
+    "task_id": "post_10102",
+    "record_id": "9b5aee1e09d59573",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291711-1-156.html",
+      "title": "Ezh2抑制剂，大家有了解的吗",
+      "author": "一切会被治愈",
+      "time": "2024/3/2",
+      "source_row_idx": 10102,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10103",
+    "record_id": "8aa50f41f10981ba",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291715-1-206.html",
+      "title": "T淋母细胞性淋巴瘤",
+      "author": "t淋母淋巴瘤iv",
+      "time": "2024/3/2",
+      "source_row_idx": 10103,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10104",
+    "record_id": "8aaa5483721732fa",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291681-1-57.html",
+      "title": "乙肝病毒携带者化疗应该注意什么？",
+      "author": "汪小汪",
+      "time": "2024/3/1",
+      "source_row_idx": 10104,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10105",
+    "record_id": "6731e9754c53d662",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291657-1-108.html",
+      "title": "伯基特淋巴瘤8疗结疗后25天复发了，怎么办该去哪个医院找哪个医生好啊，坐标锦州",
+      "author": "壳壳克星",
+      "time": "2024/3/1",
+      "source_row_idx": 10105,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10106",
+    "record_id": "b4a769590e3ef560",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291687-1-125.html",
+      "title": "nkt淋巴瘤一期高危",
+      "author": "mmmmmxxxmm",
+      "time": "2024/3/1",
+      "source_row_idx": 10106,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10107",
+    "record_id": "d86ffb21103a29f5",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291615-1-150.html",
+      "title": "双打击高级别淋巴瘤，康复了的来给我们打打气吧",
+      "author": "续杯五十年",
+      "time": "2024/3/1",
+      "source_row_idx": 10107,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10108",
+    "record_id": "19ab54e733f4521a",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291662-1-166.html",
+      "title": "大b复发滤泡，苯达莫司汀结疗一个多月，建议什么时候做移植?",
+      "author": "李妈妈治愈",
+      "time": "2024/3/1",
+      "source_row_idx": 10108,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10109",
+    "record_id": "816030d5acebda67",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291576-1-71.html",
+      "title": "血液肿瘤不要盲目升血小板，还有这些重要因素必须引起重视......",
+      "author": "福寿草",
+      "time": "2024/2/29",
+      "source_row_idx": 10109,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10110",
+    "record_id": "9fa0d2367e29c4d9",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291556-1-143.html",
+      "title": "治疗管理及心态管理的相关建议",
+      "author": "散人",
+      "time": "2024/2/29",
+      "source_row_idx": 10110,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10111",
+    "record_id": "476a63ff546ed1a1",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291578-1-189.html",
+      "title": "滤泡3a，R2和r_chop方案如何选择",
+      "author": "慢慢乐呵",
+      "time": "2024/2/29",
+      "source_row_idx": 10111,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10112",
+    "record_id": "ef4696a05cbd8663",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291606-1-212.html",
+      "title": "胃malt淋巴瘤 基因检测结果",
+      "author": "好运连连连",
+      "time": "2024/2/29",
+      "source_row_idx": 10112,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10113",
+    "record_id": "a1913fffebc3251c",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291508-1-2.html",
+      "title": "其实也没什么大不了",
+      "author": "土豪gold",
+      "time": "2024/2/28",
+      "source_row_idx": 10113,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10114",
+    "record_id": "8d46af8eb89d2326",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291496-1-11.html",
+      "title": "2023年10月14日，怀疑淋巴瘤",
+      "author": "曾经7654",
+      "time": "2024/2/28",
+      "source_row_idx": 10114,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10115",
+    "record_id": "92156073db10e19f",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291486-1-129.html",
+      "title": "第六次维持治疗~2024年2月28日",
+      "author": "雨过见彩虹",
+      "time": "2024/2/28",
+      "source_row_idx": 10115,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10116",
+    "record_id": "ade543c50a966cda",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291454-1-215.html",
+      "title": "单行性嗜上皮肠T细胞淋巴瘤",
+      "author": "恋恋清影",
+      "time": "2024/2/28",
+      "source_row_idx": 10116,
+      "quality_tag": "normal"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  },
+  {
+    "task_id": "post_10117",
+    "record_id": "5c698dcee134cc1b",
+    "metadata": {
+      "url": "https://www.house086.com/thread-291377-1-38.html",
+      "title": "血液肿瘤患者如何预防口腔溃疡",
+      "author": "王：",
+      "time": "2024/2/27",
+      "source_row_idx": 10117,
+      "quality_tag": "very_short"
+    },
+    "focus_mode": "rchop_question",
+    "focus_terms_detected": [],
+    "entities": [],
+    "relations": [],
+    "dropped_relations": []
+  }
+]

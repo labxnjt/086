@@ -1,0 +1,135 @@
+﻿canonical_event_id,canonical_label_zh,canonical_label_en,community_terms,guideline_terms,community_mentions_count,community_authors_count,guideline_evidence_count,guideline_docs,status,manual_review_needed
+bleeding,出血,bleeding,出血 / 流鼻血 / 肠出血 / 胃出血 / 颅内海绵状血管瘤出血,,5,5,0,,community_only,False
+mucositis,口腔黏膜炎,mucositis,口腔溃疡,,4,2,0,,community_only,False
+edema,水肿,edema,下肢水肿 / 全身浮肿 / 水肿,,4,4,0,,community_only,False
+alopecia,脱发,alopecia,掉头发 / 脱发,,4,4,0,,community_only,False
+fungal_infection,真菌感染,fungal infection,真菌感染 / 肺部真菌感染,,3,3,0,,community_only,False
+anorexia,食欲不振,loss of appetite,食之无味 / 食欲不振,,3,3,0,,community_only,False
+fatigue,乏力,fatigue,无力 / 身体乏力,,2,2,0,,community_only,False
+nausea,恶心,nausea,恶心,,2,2,0,,community_only,False
+bronchitis,支气管炎,bronchitis,支气管炎,,2,1,0,,community_only,True
+myalgia,肌痛,myalgia,全身酸痛 / 身上胀痛,,2,2,0,,community_only,False
+abdominal_pain,腹痛,abdominal pain,肚子疼 / 胃疼,,2,2,0,,community_only,False
+dyspnea,呼吸困难,dyspnea,气促 / 气短 / 胸闷,,1,1,0,,community_only,True
+tinnitus,耳鸣,tinnitus,耳鸣,,1,1,0,,community_only,True
+blood_count_abnormality,血象异常,blood count abnormality,,blood count,0,0,1,b-cell,guideline_only,False
+allergic_reaction,过敏反应,allergic reaction,,allergic reactions / hypersensitivity,0,0,2,b-cell,guideline_only,False
+,白细胞减少,,白细胞减少,,3,3,0,,manual_review,True
+,白细胞降低,,白细胞降低,,3,2,0,,manual_review,True
+,肺炎,,肺炎,,3,3,0,,manual_review,True
+,间质性肺炎,,间质性肺炎,,3,3,0,,manual_review,True
+,中性粒细胞降低,,中性粒细胞降低,,2,1,0,,manual_review,True
+,副作用太大,,副作用太大,,2,1,0,,manual_review,True
+,卡肺,,卡肺,,2,2,0,,manual_review,True
+,发烧,,发烧,,2,2,0,,manual_review,True
+,拉稀,,拉稀,,2,2,0,,manual_review,True
+,拉肚子,,拉肚子,,2,2,0,,manual_review,True
+,细胞因子释放综合征,,细胞因子释放综合征,,2,2,0,,manual_review,True
+,经济毒性,,经济毒性,,2,1,0,,manual_review,True
+,肠系膜脂膜炎,,肠系膜脂膜炎,,2,2,0,,manual_review,True
+,胰腺炎,,胰腺炎,,2,2,0,,manual_review,True
+,身体不耐受,,身体不耐受,,2,1,0,,manual_review,True
+,上腹部偶发疼痛,,上腹部偶发疼痛,,1,1,0,,manual_review,True
+,严重肺炎,,严重肺炎,,1,1,0,,manual_review,True
+,中性粒细胞低,,中性粒细胞低,,1,1,0,,manual_review,True
+,乙肝,,乙肝,,1,1,0,,manual_review,True
+,低血压,,低血压,,1,1,0,,manual_review,True
+,侵犯脑脊液,,侵犯脑脊液,,1,1,0,,manual_review,True
+,利妥昔单抗反应,,利妥昔单抗反应,,1,1,0,,manual_review,True
+,化疗毒性,,化疗毒性,,1,1,0,,manual_review,True
+,原发耐药,,原发耐药,,1,1,0,,manual_review,True
+,口腔痛,,口腔痛,,1,1,0,,manual_review,True
+,喉咙疼,,喉咙疼,,1,1,0,,manual_review,True
+,喘不上气,,喘不上气,,1,1,0,,manual_review,True
+,声音沙哑,,声音沙哑,,1,1,0,,manual_review,True
+,大红包,,大红包,,1,1,0,,manual_review,True
+,头不舒服,,头不舒服,,1,1,0,,manual_review,True
+,头晕,,头晕,,1,1,0,,manual_review,True
+,头疼,,头疼,,1,1,0,,manual_review,True
+,小腿酸胀发紧,,小腿酸胀发紧,,1,1,0,,manual_review,True
+,小腿间断性疼,,小腿间断性疼,,1,1,0,,manual_review,True
+,巨大胃溃疡,,巨大胃溃疡,,1,1,0,,manual_review,True
+,干扰素升高,,干扰素升高,,1,1,0,,manual_review,True
+,心源性休克,,心源性休克,,1,1,0,,manual_review,True
+,心脏副作用,,心脏副作用,,1,1,0,,manual_review,True
+,心脏痛,,心脏痛,,1,1,0,,manual_review,True
+,心脏绞痛,,心脏绞痛,,1,1,0,,manual_review,True
+,心衰,,心衰,,1,1,0,,manual_review,True
+,房颤,,房颤,,1,1,0,,manual_review,True
+,手麻,,手麻,,1,1,0,,manual_review,True
+,指头坏死,,指头坏死,,1,1,0,,manual_review,True
+,掉光头发,,掉光头发,,1,1,0,,manual_review,True
+,排尿困难,,排尿困难,,1,1,0,,manual_review,True
+,放化疗副作用,,放化疗副作用,,1,1,0,,manual_review,True
+,整夜整夜睡不着觉,,整夜整夜睡不着觉,,1,1,0,,manual_review,True
+,毒性大,,毒性大,,1,1,0,,manual_review,True
+,浑身没劲,,浑身没劲,,1,1,0,,manual_review,True
+,溃疡,,溃疡,,1,1,0,,manual_review,True
+,满口溃疡,,满口溃疡,,1,1,0,,manual_review,True
+,电解质紊乱,,电解质紊乱,,1,1,0,,manual_review,True
+,疲乏,,疲乏,,1,1,0,,manual_review,True
+,疼痛,,疼痛,,1,1,0,,manual_review,True
+,白介素升高,,白介素升高,,1,1,0,,manual_review,True
+,白细胞上升,,白细胞上升,,1,1,0,,manual_review,True
+,白肺,,白肺,,1,1,0,,manual_review,True
+,皮肤瘙痒,,皮肤瘙痒,,1,1,0,,manual_review,True
+,盐酸米托蒽醌脂质体副作用,,盐酸米托蒽醌脂质体副作用,,1,1,0,,manual_review,True
+,眼睛模糊,,眼睛模糊,,1,1,0,,manual_review,True
+,神经疼,,神经疼,,1,1,0,,manual_review,True
+,神经系统不良事件,,神经系统不良事件,,1,1,0,,manual_review,True
+,粘膜破损,,粘膜破损,,1,1,0,,manual_review,True
+,糖尿病,,糖尿病,,1,1,0,,manual_review,True
+,系统性红斑狼疮,,系统性红斑狼疮,,1,1,0,,manual_review,True
+,红药水反应,,红药水反应,,1,1,0,,manual_review,True
+,肌酐升高,,肌酐升高,,1,1,0,,manual_review,True
+,肌酐高,,肌酐高,,1,1,0,,manual_review,True
+,肚子持续疼,,肚子持续疼,,1,1,0,,manual_review,True
+,肝功能受损,,肝功能受损,,1,1,0,,manual_review,True
+,肝指标不达标,,肝指标不达标,,1,1,0,,manual_review,True
+,肝脏结节,,肝脏结节,,1,1,0,,manual_review,True
+,肝衰,,肝衰,,1,1,0,,manual_review,True
+,肠梗阻,,肠梗阻,,1,1,0,,manual_review,True
+,肺克,,肺克,,1,1,0,,manual_review,True
+,肺损伤,,肺损伤,,1,1,0,,manual_review,True
+,肺部摄取增高,,肺部摄取增高,,1,1,0,,manual_review,True
+,肺部间质改变,,肺部间质改变,,1,1,0,,manual_review,True
+,肾功能出现问题,,肾功能出现问题,,1,1,0,,manual_review,True
+,肾功能问题,,肾功能问题,,1,1,0,,manual_review,True
+,肾小球过滤率降低,,肾小球过滤率降低,,1,1,0,,manual_review,True
+,胃口变差,,胃口变差,,1,1,0,,manual_review,True
+,胃溃疡,,胃溃疡,,1,1,0,,manual_review,True
+,胃部不适,,胃部不适,,1,1,0,,manual_review,True
+,胸腔积液,,胸腔积液,,1,1,0,,manual_review,True
+,脑梗,,脑梗,,1,1,0,,manual_review,True
+,脚肿,,脚肿,,1,1,0,,manual_review,True
+,脚麻,,脚麻,,1,1,0,,manual_review,True
+,腹泻,,腹泻,,1,1,0,,manual_review,True
+,腹胀,,腹胀,,1,1,0,,manual_review,True
+,腿疼,,腿疼,,1,1,0,,manual_review,True
+,腿痛,,腿痛,,1,1,0,,manual_review,True
+,腿部胀痛,,腿部胀痛,,1,1,0,,manual_review,True
+,腿酸疼,,腿酸疼,,1,1,0,,manual_review,True
+,药物反应,,药物反应,,1,1,0,,manual_review,True
+,血小板很低,,血小板很低,,1,1,0,,manual_review,True
+,血小板极低,,血小板极低,,1,1,0,,manual_review,True
+,血小板起不来,,血小板起不来,,1,1,0,,manual_review,True
+,血小板降低,,血小板降低,,1,1,0,,manual_review,True
+,血糖骤升,,血糖骤升,,1,1,0,,manual_review,True
+,血细胞减少,,血细胞减少,,1,1,0,,manual_review,True
+,血象有所恢复,,血象有所恢复,,1,1,0,,manual_review,True
+,身上过敏痒,,身上过敏痒,,1,1,0,,manual_review,True
+,隐痛感,,隐痛感,,1,1,0,,manual_review,True
+,食欲减退,,食欲减退,,1,1,0,,manual_review,True
+,骨髓代谢异常,,骨髓代谢异常,,1,1,0,,manual_review,True
+,骨髓受损,,骨髓受损,,1,1,0,,manual_review,True
+,高烧,,高烧,,1,1,0,,manual_review,True
+,鼻窦炎,,鼻窦炎,,1,1,0,,manual_review,True
+myelosuppression,骨髓抑制,myelosuppression,严重骨髓抑制 / 长期骨髓抑制 / 骨髓抑制,hematologic toxicities,13,11,3,b-cell,shared,False
+infection,感染,infection,感染 / 感染性休克 / 感染甲流肺炎 / 曲霉菌感染 / 粒缺感染 / 细菌感染 / 肺炎感染 / 肺部感染 / 肺部真菌严重感染,infection / infectious complications,12,12,8,b-cell,shared,False
+neutropenia,中性粒细胞减少,neutropenia,中性粒细胞减少 / 中性粒细胞减少症 / 白细胞低,neutropenia,6,6,10,b-cell,shared,False
+thrombocytopenia,血小板减少,thrombocytopenia,血小板减少,thrombocytopenia,3,3,2,b-cell,shared,False
+anemia,贫血,anemia,严重贫血 / 中度贫血 / 轻微贫血,anemia,3,3,2,b-cell,shared,False
+vomiting,呕吐,vomiting,呕吐,vomiting,2,2,1,b-cell,shared,False
+skin_toxicity,皮肤毒性,skin toxicity,皮疹,erythema / skin toxicities,2,1,2,b-cell,shared,False
+peripheral_neuropathy,周围神经病变,peripheral neuropathy,右半身间断性麻木,neuropathy / peripheral neuropathy,1,1,3,b-cell,shared,False
+cardiotoxicity,心脏毒性,cardiotoxicity,心脏毒性,cardiac monitoring,1,1,1,b-cell,shared,False
